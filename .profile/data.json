@@ -1,0 +1,168 @@
+{
+ "key": "c9237b12",
+ "stars": 1,
+ "contributions": 346,
+ "repos": 5,
+ "followers": 1,
+ "languages": [
+  [
+   "Rust",
+   9126
+  ],
+  [
+   "Just",
+   229
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 87,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 87,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 24,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 25,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 29,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 4,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 10,
+  "longest": 10
+ },
+ "pins": [
+  {
+   "name": "xyragenlinux",
+   "url": "https://github.com/xyragen/xyragenlinux",
+   "text": "XyragenLinux is a minimal, source based Linux distribution using OpenRC.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "xyragenlinux",
+   "url": "https://github.com/xyragen/xyragenlinux",
+   "text": "XyragenLinux is a minimal, source based Linux distribution using OpenRC.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "xyragen",
+   "url": "https://github.com/xyragen/xyragen",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "xsync",
+   "url": "https://github.com/xyragen/xsync",
+   "text": "xsync is an all in one file transfer and synchronization system.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "xbuilds",
+   "url": "https://github.com/xyragen/xbuilds",
+   "text": "package repo for xyragen linux",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "xpkg",
+   "url": "https://github.com/xyragen/xpkg",
+   "text": "xpkg is the package manager for xyragen linux.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}

@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/xyragen/xyragenlinux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xyragenlinux-dark.svg"><img src="assets/project-xyragenlinux-light.svg" width="49%" alt="xyragenlinux"></picture></a>&nbsp;<a href="https://github.com/xyragen/xsync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xsync-dark.svg"><img src="assets/project-xsync-light.svg" width="49%" alt="xsync"></picture></a>
-
-<a href="https://github.com/xyragen/xyragen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xyragen-dark.svg"><img src="assets/project-xyragen-light.svg" width="49%" alt="xyragen"></picture></a>&nbsp;<a href="https://github.com/xyragen/xbuilds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xbuilds-dark.svg"><img src="assets/project-xbuilds-light.svg" width="49%" alt="xbuilds"></picture></a>
+<a href="https://github.com/xyragen/xyragenlinux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xyragenlinux-dark.svg"><img src="assets/project-xyragenlinux-light.svg" width="49%" alt="xyragenlinux"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
