@@ -1,5 +1,5 @@
 {
- "key": "fce196ff",
+ "key": "67f658b4",
  "stars": 1,
  "contributions": 358,
  "repos": 6,
@@ -8,6 +8,10 @@
   [
    "Rust",
    19106
+  ],
+  [
+   "C",
+   10748
   ],
   [
    "Just",
@@ -138,7 +142,7 @@
    "text": "XyragenLinux is a minimal, source based Linux distribution using OpenRC.",
    "fork": false,
    "stars": 1,
-   "language": null,
+   "language": "Shell",
    "topics": []
   }
  ],
@@ -149,7 +153,7 @@
    "text": "XyragenLinux is a minimal, source based Linux distribution using OpenRC.",
    "fork": false,
    "stars": 1,
-   "language": null,
+   "language": "Shell",
    "topics": []
   },
   {
