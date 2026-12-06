@@ -1,15 +1,10 @@
 {
- "key": "6c5ddf47",
- "stars": 1,
- "contributions": 188,
- "repos": 4,
+ "key": "d430b2fa",
+ "stars": 0,
+ "contributions": 148,
+ "repos": 3,
  "followers": 1,
- "languages": [
-  [
-   "C",
-   10748
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -18,7 +13,7 @@
     "today": false
    },
    {
-    "c": 17,
+    "c": 0,
     "day": 23,
     "today": false
    },
@@ -33,12 +28,12 @@
     "today": false
    },
    {
-    "c": 25,
+    "c": 10,
     "day": 26,
     "today": false
    },
    {
-    "c": 12,
+    "c": 10,
     "day": 27,
     "today": false
    },
@@ -103,27 +98,8 @@
   "current": 0,
   "longest": 5
  },
- "pins": [
-  {
-   "name": "xyragenlinux",
-   "url": "https://github.com/xyragen/xyragenlinux",
-   "text": "XyragenLinux is a minimal, source based Linux distribution using OpenRC.",
-   "fork": false,
-   "stars": 1,
-   "language": "Shell",
-   "topics": []
-  }
- ],
+ "pins": [],
  "all": [
-  {
-   "name": "xyragenlinux",
-   "url": "https://github.com/xyragen/xyragenlinux",
-   "text": "XyragenLinux is a minimal, source based Linux distribution using OpenRC.",
-   "fork": false,
-   "stars": 1,
-   "language": "Shell",
-   "topics": []
-  },
   {
    "name": "xyragen",
    "url": "https://github.com/xyragen/xyragen",
