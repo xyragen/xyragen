@@ -1,8 +1,8 @@
 {
- "key": "d46db5fc",
+ "key": "7ea94711",
  "stars": 0,
- "contributions": 148,
- "repos": 3,
+ "contributions": 40,
+ "repos": 1,
  "followers": 1,
  "languages": [],
  "days": [
@@ -28,12 +28,12 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 0,
     "day": 26,
     "today": false
    },
    {
-    "c": 10,
+    "c": 0,
     "day": 27,
     "today": false
    },
@@ -112,24 +112,6 @@
    "name": "xyragen",
    "url": "https://github.com/xyragen/xyragen",
    "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "xbuilds",
-   "url": "https://github.com/xyragen/xbuilds",
-   "text": "package repo for xyragen linux",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "xpkg",
-   "url": "https://github.com/xyragen/xpkg",
-   "text": "xpkg is the package manager for xyragen linux.",
    "fork": false,
    "stars": 0,
    "language": null,
