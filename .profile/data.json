@@ -1,15 +1,10 @@
 {
- "key": "2738d5d3",
+ "key": "beabb4fc",
  "stars": 0,
- "contributions": 55,
- "repos": 3,
+ "contributions": 47,
+ "repos": 2,
  "followers": 1,
- "languages": [
-  [
-   "C++",
-   7106
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -97,16 +92,20 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 6,
     "day": 8,
     "today": false
    },
    {
-    "c": 3,
+    "c": 1,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -118,21 +117,12 @@
  "pins": [],
  "all": [
   {
-   "name": "basic-kernel",
-   "url": "https://github.com/xyragen/basic-kernel",
-   "text": "basic-kernel for reference alongside Basic Kernel from Scratch Guide.",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "CGen",
    "url": "https://github.com/xyragen/CGen",
    "text": "CGen is a build configuration generator for C/C++",
    "fork": false,
    "stars": 0,
-   "language": "C++",
+   "language": null,
    "topics": []
   },
   {
