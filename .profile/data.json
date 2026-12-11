@@ -1,5 +1,5 @@
 {
- "key": "beabb4fc",
+ "key": "13585c7b",
  "stars": 0,
  "contributions": 47,
  "repos": 2,
@@ -104,14 +104,18 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 5
  },
  "pins": [],
