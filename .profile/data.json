@@ -1,15 +1,10 @@
 {
- "key": "8ce312ac",
+ "key": "1ca083e5",
  "stars": 0,
- "contributions": 131,
+ "contributions": 73,
  "repos": 2,
  "followers": 1,
- "languages": [
-  [
-   "Go",
-   26040
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -80,14 +75,14 @@
     "today": false
    },
    {
-    "c": 27,
+    "c": 0,
     "day": 12,
     "today": false
    }
   ],
   [
    {
-    "c": 32,
+    "c": 0,
     "day": 13,
     "today": false
    },
@@ -102,7 +97,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 16,
     "today": true
    },
@@ -112,7 +107,7 @@
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 3,
   "longest": 5
  },
  "pins": [],
@@ -123,7 +118,7 @@
    "text": "TimeSync is a lightweight system synchronization daemon.",
    "fork": false,
    "stars": 0,
-   "language": "Go",
+   "language": null,
    "topics": []
   },
   {
