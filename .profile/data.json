@@ -1,8 +1,8 @@
 {
- "key": "c1ade093",
+ "key": "7e9adfe7",
  "stars": 0,
- "contributions": 44,
- "repos": 3,
+ "contributions": 41,
+ "repos": 1,
  "followers": 1,
  "languages": [],
  "days": [
@@ -75,14 +75,14 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 19,
     "today": false
    }
   ],
   [
    {
-    "c": 2,
+    "c": 1,
     "day": 20,
     "today": true
    },
@@ -95,29 +95,11 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 1,
   "longest": 5
  },
  "pins": [],
  "all": [
-  {
-   "name": "networkshell",
-   "url": "https://github.com/xyragen/networkshell",
-   "text": "networkshell is a simple shell for internet-rs with basic coreutils for the client",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "internet-rs-client",
-   "url": "https://github.com/xyragen/internet-rs-client",
-   "text": "internet-rs is an internet simulation",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
   {
    "name": "xyragen",
    "url": "https://github.com/xyragen/xyragen",
