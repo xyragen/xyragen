@@ -1,10 +1,15 @@
 {
- "key": "7d30d5bd",
+ "key": "c10c9a85",
  "stars": 1,
- "contributions": 55,
+ "contributions": 67,
  "repos": 2,
  "followers": 2,
- "languages": [],
+ "languages": [
+  [
+   "C++",
+   4322
+  ]
+ ],
  "days": [
   [
    {
@@ -97,17 +102,17 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 23,
     "today": false
    },
    {
-    "c": 2,
+    "c": 10,
     "day": 24,
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 25,
     "today": true
    },
@@ -115,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 5
  },
  "pins": [],
@@ -135,7 +140,7 @@
    "text": "Xeloc is a full stack web framework.",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "C++",
    "topics": []
   }
  ]
