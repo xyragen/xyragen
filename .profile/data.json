@@ -1,8 +1,8 @@
 {
- "key": "c12b1c06",
+ "key": "d35bc478",
  "stars": 1,
- "contributions": 67,
- "repos": 2,
+ "contributions": 69,
+ "repos": 3,
  "followers": 2,
  "languages": [
   [
@@ -112,19 +112,19 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 25,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 5
  },
  "pins": [],
@@ -135,6 +135,15 @@
    "text": "My GitHub profile",
    "fork": false,
    "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hyprland-rice",
+   "url": "https://github.com/xyragen/hyprland-rice",
+   "text": "hyprland rice i made",
+   "fork": false,
+   "stars": 0,
    "language": null,
    "topics": []
   },
