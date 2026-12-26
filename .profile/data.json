@@ -1,13 +1,17 @@
 {
- "key": "d35bc478",
+ "key": "adc7184d",
  "stars": 1,
- "contributions": 69,
- "repos": 3,
+ "contributions": 74,
+ "repos": 2,
  "followers": 2,
  "languages": [
   [
-   "C++",
-   4322
+   "QML",
+   21496
+  ],
+  [
+   "Lua",
+   8254
   ]
  ],
  "days": [
@@ -107,17 +111,17 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 8,
     "day": 24,
     "today": false
    },
    {
-    "c": 3,
+    "c": 1,
     "day": 25,
     "today": false
    },
    {
-    "c": 1,
+    "c": 10,
     "day": 26,
     "today": true
    }
@@ -144,16 +148,7 @@
    "text": "hyprland rice i made",
    "fork": false,
    "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "xeloc",
-   "url": "https://github.com/xyragen/xeloc",
-   "text": "Xeloc is a full stack web framework.",
-   "fork": false,
-   "stars": 0,
-   "language": "C++",
+   "language": "QML",
    "topics": []
   }
  ]
