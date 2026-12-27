@@ -1,57 +1,11 @@
 {
- "key": "adc7184d",
+ "key": "c483b80f",
  "stars": 1,
- "contributions": 74,
- "repos": 2,
+ "contributions": 76,
+ "repos": 1,
  "followers": 2,
- "languages": [
-  [
-   "QML",
-   21496
-  ],
-  [
-   "Lua",
-   8254
-  ]
- ],
+ "languages": [],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -121,10 +75,23 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 12,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -140,15 +107,6 @@
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "hyprland-rice",
-   "url": "https://github.com/xyragen/hyprland-rice",
-   "text": "hyprland rice i made",
-   "fork": false,
-   "stars": 0,
-   "language": "QML",
    "topics": []
   }
  ]
