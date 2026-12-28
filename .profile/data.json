@@ -1,13 +1,21 @@
 {
- "key": "7c3debfd",
+ "key": "49ae61bb",
  "stars": 1,
- "contributions": 92,
+ "contributions": 122,
  "repos": 6,
  "followers": 2,
  "languages": [
   [
    "Lua",
-   148289
+   163061
+  ],
+  [
+   "C++",
+   81775
+  ],
+  [
+   "CMake",
+   3909
   ]
  ],
  "days": [
@@ -87,7 +95,7 @@
   ],
   [
    {
-    "c": 23,
+    "c": 53,
     "day": 27,
     "today": false
    },
@@ -133,7 +141,7 @@
    "text": "xenzmil util for xenzmil os",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "C++",
    "topics": []
   },
   {
@@ -142,7 +150,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Lua",
    "topics": []
   },
   {
@@ -151,7 +159,7 @@
    "text": "Xenzmil OS is a declarative Linux distribution with a source based package manager and generations.",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Shell",
    "topics": []
   },
   {
