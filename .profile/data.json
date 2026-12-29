@@ -1,7 +1,7 @@
 {
- "key": "dbeeda23",
+ "key": "34feb393",
  "stars": 1,
- "contributions": 472,
+ "contributions": 572,
  "repos": 8,
  "followers": 3,
  "languages": [
@@ -20,6 +20,10 @@
   [
    "Assembly",
    13808
+  ],
+  [
+   "C",
+   5784
   ],
   [
    "CMake",
@@ -113,7 +117,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 103,
     "day": 29,
     "today": true
    },
@@ -144,6 +148,24 @@
    "fork": false,
    "stars": 0,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "vscode-rs",
+   "url": "https://github.com/xyragen/vscode-rs",
+   "text": "vscode-rs is an entire 1:1 port of VSCode to Rust alongside removed telemetry.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "xenzmil-os",
+   "url": "https://github.com/xyragen/xenzmil-os",
+   "text": "Xenzmil OS is a declarative Linux distribution with a source based package manager and generations.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   }
  ],

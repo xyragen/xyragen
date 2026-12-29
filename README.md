@@ -10,6 +10,8 @@
 
 <a href="https://github.com/xyragen/pakpatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pakpatch-dark.svg"><img src="assets/project-pakpatch-light.svg" width="49%" alt="pakpatch"></picture></a>&nbsp;<a href="https://github.com/xyragen/xenz-util"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xenz-util-dark.svg"><img src="assets/project-xenz-util-light.svg" width="49%" alt="xenz-util"></picture></a>
 
+<a href="https://github.com/xyragen/vscode-rs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vscode-rs-dark.svg"><img src="assets/project-vscode-rs-light.svg" width="49%" alt="vscode-rs"></picture></a>&nbsp;<a href="https://github.com/xyragen/xenzmil-os"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xenzmil-os-dark.svg"><img src="assets/project-xenzmil-os-light.svg" width="49%" alt="xenzmil-os"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
