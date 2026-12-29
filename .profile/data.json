@@ -1,21 +1,29 @@
 {
- "key": "86d8f65c",
+ "key": "bb19c18a",
  "stars": 1,
- "contributions": 125,
- "repos": 7,
- "followers": 2,
+ "contributions": 402,
+ "repos": 8,
+ "followers": 3,
  "languages": [
   [
+   "Rust",
+   267682
+  ],
+  [
    "Lua",
-   163061
+   171859
   ],
   [
    "C++",
-   81775
+   112253
+  ],
+  [
+   "Assembly",
+   13808
   ],
   [
    "CMake",
-   3909
+   4146
   ]
  ],
  "days": [
@@ -95,17 +103,17 @@
   ],
   [
    {
-    "c": 53,
+    "c": 102,
     "day": 27,
     "today": false
    },
    {
-    "c": 8,
+    "c": 235,
     "day": 28,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 29,
     "today": true
    },
@@ -116,10 +124,29 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 5
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "pakpatch",
+   "url": "https://github.com/xyragen/pakpatch",
+   "text": "pakpatch helps maintain packages for source based package managers",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "xenz-util",
+   "url": "https://github.com/xyragen/xenz-util",
+   "text": "xenzmil util for xenzmil os",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  }
+ ],
  "all": [
   {
    "name": "xyragen",
@@ -131,12 +158,21 @@
    "topics": []
   },
   {
+   "name": "vscode-rs",
+   "url": "https://github.com/xyragen/vscode-rs",
+   "text": "vscode-rs is an entire 1:1 port of VSCode to Rust alongside removed telemetry.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "userdo",
    "url": "https://github.com/xyragen/userdo",
    "text": "userdo is a simple cli tool for running commands as another user or root",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Assembly",
    "topics": []
   },
   {
