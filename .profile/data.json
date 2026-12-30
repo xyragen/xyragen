@@ -1,7 +1,7 @@
 {
- "key": "7f97b66d",
+ "key": "13a984c2",
  "stars": 1,
- "contributions": 630,
+ "contributions": 767,
  "repos": 9,
  "followers": 3,
  "languages": [
@@ -15,11 +15,7 @@
   ],
   [
    "C++",
-   136443
-  ],
-  [
-   "Assembly",
-   13808
+   148055
   ],
   [
    "C",
@@ -112,7 +108,7 @@
     "today": false
    },
    {
-    "c": 303,
+    "c": 299,
     "day": 28,
     "today": false
    },
@@ -122,7 +118,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 142,
     "day": 30,
     "today": true
    },
@@ -184,6 +180,15 @@
    "topics": []
   },
   {
+   "name": "doggy",
+   "url": "https://github.com/xyragen/doggy",
+   "text": "doggy is a gpu accelerated terminal emulator",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "alloyshaderlanguage",
    "url": "https://github.com/xyragen/alloyshaderlanguage",
    "text": "ASL (Alloy Shader Language) is a MSL-like shader language for linux.",
@@ -199,15 +204,6 @@
    "fork": false,
    "stars": 0,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "userdo",
-   "url": "https://github.com/xyragen/userdo",
-   "text": "userdo is a simple cli tool for running commands as another user or root",
-   "fork": false,
-   "stars": 0,
-   "language": "Assembly",
    "topics": []
   },
   {
