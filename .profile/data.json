@@ -1,7 +1,7 @@
 {
- "key": "134808b4",
+ "key": "ca708bcd",
  "stars": 1,
- "contributions": 1277,
+ "contributions": 1288,
  "repos": 10,
  "followers": 3,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 12,
     "day": 31,
     "today": true
    },
@@ -172,12 +172,21 @@
    "topics": []
   },
   {
-   "name": "xenzmil-os",
-   "url": "https://github.com/xyragen/xenzmil-os",
-   "text": "Xenzmil OS is a declarative Linux distribution with a source based package manager and generations.",
+   "name": "alloyshaderlanguage",
+   "url": "https://github.com/xyragen/alloyshaderlanguage",
+   "text": "ASL (Alloy Shader Language) is a MSL-like shader language for linux.",
    "fork": false,
    "stars": 0,
-   "language": "Shell",
+   "language": "Zig",
+   "topics": []
+  },
+  {
+   "name": "doggy",
+   "url": "https://github.com/xyragen/doggy",
+   "text": "doggy is a gpu accelerated terminal emulator",
+   "fork": false,
+   "stars": 0,
+   "language": "Odin",
    "topics": []
   }
  ],
