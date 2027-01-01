@@ -12,7 +12,7 @@
 
 <a href="https://github.com/xyragen/vscode-rs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vscode-rs-dark.svg"><img src="assets/project-vscode-rs-light.svg" width="49%" alt="vscode-rs"></picture></a>&nbsp;<a href="https://github.com/xyragen/alloyshaderlanguage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-alloyshaderlanguage-dark.svg"><img src="assets/project-alloyshaderlanguage-light.svg" width="49%" alt="alloyshaderlanguage"></picture></a>
 
-<a href="https://github.com/xyragen/doggy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-doggy-dark.svg"><img src="assets/project-doggy-light.svg" width="49%" alt="doggy"></picture></a>
+<a href="https://github.com/xyragen/doggy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-doggy-dark.svg"><img src="assets/project-doggy-light.svg" width="49%" alt="doggy"></picture></a>&nbsp;<a href="https://github.com/xyragen/xyragenkerneldistribution"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xyragenkerneldistribution-dark.svg"><img src="assets/project-xyragenkerneldistribution-light.svg" width="49%" alt="xyragenkerneldistribution"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

@@ -1,8 +1,8 @@
 {
- "key": "ca708bcd",
+ "key": "5a534545",
  "stars": 1,
- "contributions": 1288,
- "repos": 10,
+ "contributions": 1303,
+ "repos": 12,
  "followers": 3,
  "languages": [
   [
@@ -15,7 +15,11 @@
   ],
   [
    "Odin",
-   315695
+   383449
+  ],
+  [
+   "Assembly",
+   209161
   ],
   [
    "Lua",
@@ -28,10 +32,6 @@
   [
    "Java",
    113109
-  ],
-  [
-   "C",
-   7676
   ]
  ],
  "days": [
@@ -131,11 +131,15 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 27,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -188,6 +192,15 @@
    "stars": 0,
    "language": "Odin",
    "topics": []
+  },
+  {
+   "name": "xyragenkerneldistribution",
+   "url": "https://github.com/xyragen/xyragenkerneldistribution",
+   "text": "xyragen kernel distribution is a modern x86_64 kernel with absolutely no fucking software support.",
+   "fork": false,
+   "stars": 0,
+   "language": "Assembly",
+   "topics": []
   }
  ],
  "all": [
@@ -198,6 +211,24 @@
    "fork": false,
    "stars": 1,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "xenzstrap",
+   "url": "https://github.com/xyragen/xenzstrap",
+   "text": "xenzstrap is used to build a brand new base system for xenzmil os",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "xyragenkerneldistribution",
+   "url": "https://github.com/xyragen/xyragenkerneldistribution",
+   "text": "xyragen kernel distribution is a modern x86_64 kernel with absolutely no fucking software support.",
+   "fork": false,
+   "stars": 0,
+   "language": "Assembly",
    "topics": []
   },
   {
