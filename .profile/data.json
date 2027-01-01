@@ -1,7 +1,7 @@
 {
- "key": "5a534545",
+ "key": "f156f9c0",
  "stars": 1,
- "contributions": 1303,
+ "contributions": 1329,
  "repos": 12,
  "followers": 3,
  "languages": [
@@ -14,20 +14,20 @@
    489165
   ],
   [
+   "Assembly",
+   429283
+  ],
+  [
    "Odin",
    383449
   ],
   [
-   "Assembly",
-   209161
+   "C++",
+   215726
   ],
   [
    "Lua",
    188141
-  ],
-  [
-   "C++",
-   172660
   ],
   [
    "Java",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 27,
+    "c": 53,
     "day": 31,
     "today": false
    },
@@ -219,7 +219,7 @@
    "text": "xenzstrap is used to build a brand new base system for xenzmil os",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "C++",
    "topics": []
   },
   {
