@@ -1,7 +1,7 @@
 {
- "key": "70d8a7ef",
+ "key": "5ad6a4e9",
  "stars": 1,
- "contributions": 1335,
+ "contributions": 1559,
  "repos": 12,
  "followers": 3,
  "languages": [
@@ -10,16 +10,16 @@
    1025316
   ],
   [
+   "Assembly",
+   618317
+  ],
+  [
    "Zig",
    489165
   ],
   [
-   "Assembly",
-   455949
-  ],
-  [
    "Odin",
-   383449
+   440866
   ],
   [
    "C++",
@@ -136,11 +136,15 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 230,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
