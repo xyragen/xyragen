@@ -1,8 +1,8 @@
 {
- "key": "5ad6a4e9",
+ "key": "2df0b8cd",
  "stars": 1,
- "contributions": 1559,
- "repos": 12,
+ "contributions": 1604,
+ "repos": 13,
  "followers": 3,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Assembly",
-   618317
+   682803
   ],
   [
    "Zig",
@@ -19,7 +19,7 @@
   ],
   [
    "Odin",
-   440866
+   455638
   ],
   [
    "C++",
@@ -136,20 +136,20 @@
     "today": false
    },
    {
-    "c": 230,
+    "c": 274,
     "day": 1,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 2,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 7,
-  "longest": 7
+  "current": 8,
+  "longest": 8
  },
  "pins": [
   {
@@ -214,6 +214,15 @@
    "text": "My GitHub profile",
    "fork": false,
    "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "superlang",
+   "url": "https://github.com/xyragen/superlang",
+   "text": "A compiled systems programming language with live hot reloading, auto SIMD, GPU offloading, inline assembly, manual memory arenas, and bare metal support.",
+   "fork": false,
+   "stars": 0,
    "language": null,
    "topics": []
   },
